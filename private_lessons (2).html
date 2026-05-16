@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MacSailing · Private Lesson Guide</title>
+<link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700;900&display=swap" rel="stylesheet">
+<style>
+
+:root{--blue:#0056A0;--mid:#3A7FC1;--pale:#D6E8F7;--dark:#0D3A6B;--deep:#07223F;--off:#F5F8FC;--text:#1a2e3b;--muted:#5a7a96;--border:#D0DDED;--accent:#F4A24D;--success:#2E9E6B;--danger:#C0392B;--warn:#E67E22;--purple:#6D28D9;--r:10px}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Lato',sans-serif;background:#fff;color:var(--text);min-height:100vh}
+.hero{background:linear-gradient(140deg,var(--deep) 0%,var(--dark) 55%,var(--blue) 100%);padding:40px 32px 36px;position:relative;overflow:hidden}
+.hero::after{content:'';position:absolute;bottom:0;left:0;right:0;height:50px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 50'%3E%3Cpath fill='%23F5F8FC' d='M0,25L80,28C160,32,320,38,480,36C640,34,800,25,960,22C1120,19,1280,23,1360,26L1440,28L1440,50L0,65Z'/%3E%3C/svg%3E") no-repeat bottom;background-size:cover}
+.hero img{width:130px;margin-bottom:18px;display:block}
+.hero .tag{display:inline-block;background:rgba(244,162,77,.18);border:1px solid rgba(244,162,77,.5);color:var(--accent);font-size:.62rem;text-transform:uppercase;letter-spacing:.18em;padding:4px 12px;border-radius:20px;margin-bottom:10px;font-weight:700}
+.hero h1{font-weight:900;color:white;font-size:clamp(1.6rem,4vw,2.2rem);line-height:1.1;margin-bottom:8px}
+.hero p{color:rgba(255,255,255,.62);font-size:.9rem;max-width:520px;line-height:1.65}
+.page{background:var(--off);padding:20px 20px 40px}
+.card{background:white;border:1px solid var(--border);border-radius:var(--r);margin-bottom:16px;overflow:hidden}
+.card-hdr{padding:11px 18px}
+.card-hdr.blue{background:var(--pale);border-bottom:2px solid var(--blue)}
+.card-hdr.blue p{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.12em;color:var(--blue)}
+.card-hdr.green{background:#EDFBF3;border-bottom:2px solid var(--success)}
+.card-hdr.green p{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.12em;color:#1A7048}
+.card-hdr.amber{background:#FFF5EB;border-bottom:2px solid var(--warn)}
+.card-hdr.amber p{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.12em;color:#A65100}
+.card-hdr.dark{background:var(--blue)}
+.card-hdr.dark p{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.12em;color:white}
+.card-hdr.purple{background:#F3F0FD;border-bottom:2px solid var(--purple)}
+.card-hdr.purple p{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.12em;color:var(--purple)}
+.card-body{padding:14px 18px}
+h3.sub{font-size:13px;font-weight:700;color:var(--blue);margin:16px 0 8px}
+h3.sub:first-child{margin-top:0}
+p.lead{font-size:.88rem;color:var(--muted);line-height:1.7;margin-bottom:12px}
+ul.st{list-style:none;display:flex;flex-direction:column;gap:5px;margin-bottom:10px}
+ul.st li{font-size:.86rem;color:var(--text);padding-left:14px;position:relative;line-height:1.5}
+ul.st li::before{content:'▸';position:absolute;left:0;color:var(--mid);font-size:.65rem;top:4px}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:12px}
+.g3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;margin-bottom:12px}
+.inner-card{background:var(--off);border-radius:8px;padding:12px 14px}
+.inner-card h4{font-size:.82rem;font-weight:700;color:var(--blue);margin-bottom:6px}
+.inner-card p{font-size:.83rem;color:var(--muted);line-height:1.55}
+.al{border-radius:8px;padding:11px 14px;margin-bottom:10px;display:flex;gap:10px;align-items:flex-start}
+.al-i{background:var(--pale);border-left:3px solid var(--mid)}
+.al-s{background:#EDFBF3;border-left:3px solid var(--success)}
+.al-w{background:#FFF5EB;border-left:3px solid var(--warn)}
+.al-d{background:#FEF2F2;border-left:3px solid var(--danger)}
+.al-p{background:#F3F0FD;border-left:3px solid var(--purple)}
+.ai{font-size:1rem;flex-shrink:0;margin-top:1px}
+.at{font-size:.83rem;line-height:1.6;color:var(--text)}
+.at strong{font-weight:700}
+.tw{overflow-x:auto;margin-bottom:10px}
+table{width:100%;border-collapse:collapse;font-size:.82rem}
+th{background:var(--blue);color:white;padding:8px 12px;text-align:left;font-size:.72rem;text-transform:uppercase;letter-spacing:.06em;font-weight:700}
+th:first-child{border-radius:5px 0 0 0}th:last-child{border-radius:0 5px 0 0}
+td{padding:8px 12px;border-bottom:1px solid var(--border);color:var(--text);vertical-align:top;font-size:.83rem}
+tr:last-child td{border-bottom:none}
+tr:hover td{background:var(--off)}
+.timeline{display:flex;flex-direction:column}
+.tblock{display:flex;gap:14px;align-items:flex-start;padding:14px 0;border-bottom:1px solid var(--border)}
+.tblock:last-child{border-bottom:none}
+.ttime{min-width:80px;font-size:.78rem;font-weight:700;color:var(--blue);padding-top:2px;flex-shrink:0}
+.tcontent h4{font-size:.9rem;font-weight:700;color:var(--text);margin-bottom:4px}
+.tcontent p{font-size:.83rem;color:var(--muted);line-height:1.55;margin-bottom:6px}
+.phase-badge{display:inline-block;font-size:.68rem;font-weight:700;padding:2px 8px;border-radius:10px;margin-bottom:6px}
+.phase-badge.prep{background:#FFF5EB;color:#A65100}
+.phase-badge.active{background:#EDFBF3;color:#1A7048}
+.phase-badge.debrief{background:var(--pale);color:var(--blue)}
+.phase-badge.admin{background:#F3F0FD;color:var(--purple)}
+.goal-card{border-radius:8px;padding:12px 14px;margin-bottom:8px;border-left:4px solid;display:flex;gap:12px;align-items:flex-start}
+.goal-card.cs{background:#EDFBF3;border-color:var(--success)}
+.goal-card.conf{background:#FFF5EB;border-color:var(--warn)}
+.goal-card.race{background:var(--pale);border-color:var(--blue)}
+.goal-card.first{background:#F3F0FD;border-color:var(--purple)}
+.goal-card.skill{background:#FEF2F2;border-color:var(--danger)}
+.goal-card.rental{background:#FFFBEB;border-color:var(--accent)}
+.goal-icon{font-size:1.4rem;flex-shrink:0}
+.goal-info h4{font-size:.88rem;font-weight:700;margin-bottom:3px}
+.goal-info p{font-size:.82rem;color:var(--muted);line-height:1.5}
+.goal-card.cs .goal-info h4{color:#1A7048}
+.goal-card.conf .goal-info h4{color:#A65100}
+.goal-card.race .goal-info h4{color:var(--blue)}
+.goal-card.first .goal-info h4{color:var(--purple)}
+.goal-card.skill .goal-info h4{color:var(--danger)}
+.goal-card.rental .goal-info h4{color:#A65100}
+.pathway-btn{display:inline-block;background:var(--blue);color:white;padding:10px 20px;border-radius:7px;font-size:.86rem;font-weight:700;text-decoration:none;margin-top:8px}
+.pathway-btn:hover{background:var(--dark)}
+@media(max-width:600px){.g2,.g3{grid-template-columns:1fr}}
+
+
+/* ACCORDION */
+.acc-item{background:white;border:1px solid var(--border);border-radius:var(--r);margin-bottom:10px;overflow:hidden}
+.acc-hdr{padding:14px 18px;cursor:pointer;display:flex;align-items:center;justify-content:space-between;transition:background .15s;user-select:none}
+.acc-hdr:hover{background:var(--off)}
+.acc-hdr.open{background:var(--pale)}
+.acc-hdr.open .acc-title{color:var(--blue)}
+.acc-hdr.open .acc-chevron{transform:rotate(180deg)}
+.acc-title{font-size:13px;font-weight:700;color:var(--text);display:flex;align-items:center;gap:10px}
+.acc-title .acc-icon{font-size:1rem}
+.acc-chevron{color:var(--muted);font-size:.75rem;transition:transform .25s;flex-shrink:0}
+.acc-body{display:none;padding:14px 18px;border-top:1px solid var(--border)}
+.acc-body.open{display:block}
+.acc-hdr.blue-hdr{background:var(--pale);border-bottom:2px solid var(--blue)}
+.acc-hdr.blue-hdr .acc-title{color:var(--blue)}
+.acc-hdr.green-hdr{background:#EDFBF3;border-bottom:2px solid var(--success)}
+.acc-hdr.green-hdr .acc-title{color:#1A7048}
+.acc-hdr.amber-hdr{background:#FFF5EB;border-bottom:2px solid var(--warn)}
+.acc-hdr.amber-hdr .acc-title{color:#A65100}
+.acc-hdr.red-hdr{background:#FEF2F2;border-bottom:2px solid var(--danger)}
+.acc-hdr.red-hdr .acc-title{color:var(--danger)}
+.acc-hdr.dark-hdr{background:var(--blue)}
+.acc-hdr.dark-hdr .acc-title{color:white}
+.acc-hdr.dark-hdr .acc-chevron{color:rgba(255,255,255,.7)}
+
+</style>
+</head>
+<body>
+
+<div class="hero">
+  <div class="tag">Training Add-On · Staff Hub</div>
+  <h1>Private Lesson Guide</h1>
+  <p>Plan it. Deliver it. Log it. Leave them with a next step.</p>
+</div>
+
+
+<div class="page">
+<div style="display:flex;justify-content:flex-end;gap:8px;padding:0 0 12px">
+  <button onclick="openAll()" style="background:none;border:1px solid var(--border);border-radius:6px;padding:5px 12px;font-size:.78rem;color:var(--muted);cursor:pointer;font-family:Lato,sans-serif">Expand all</button>
+  <button onclick="closeAll()" style="background:none;border:1px solid var(--border);border-radius:6px;padding:5px 12px;font-size:.78rem;color:var(--muted);cursor:pointer;font-family:Lato,sans-serif">Collapse all</button>
+</div>
+
+</div>
+
+<script>
+
+
+function toggleAcc(el) {
+  const hdr = el;
+  const body = hdr.nextElementSibling;
+  const isOpen = hdr.classList.contains('open');
+  hdr.classList.toggle('open', !isOpen);
+  body.classList.toggle('open', !isOpen);
+}
+function openAll() {
+  document.querySelectorAll('.acc-hdr').forEach(h => {
+    h.classList.add('open');
+    h.nextElementSibling.classList.add('open');
+  });
+}
+function closeAll() {
+  document.querySelectorAll('.acc-hdr').forEach(h => {
+    h.classList.remove('open');
+    h.nextElementSibling.classList.remove('open');
+  });
+}
+
+</script>
+</body>
+</html>
