@@ -6,30 +6,15 @@
 <title>MacSailing · Private Lesson Guide</title>
 <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700;900&display=swap" rel="stylesheet">
 <style>
-
 :root{--blue:#0056A0;--mid:#3A7FC1;--pale:#D6E8F7;--dark:#0D3A6B;--deep:#07223F;--off:#F5F8FC;--text:#1a2e3b;--muted:#5a7a96;--border:#D0DDED;--accent:#F4A24D;--success:#2E9E6B;--danger:#C0392B;--warn:#E67E22;--purple:#6D28D9;--r:10px}
 *{margin:0;padding:0;box-sizing:border-box}
 body{font-family:'Lato',sans-serif;background:#fff;color:var(--text);min-height:100vh}
 .hero{background:linear-gradient(140deg,var(--deep) 0%,var(--dark) 55%,var(--blue) 100%);padding:40px 32px 36px;position:relative;overflow:hidden}
 .hero::after{content:'';position:absolute;bottom:0;left:0;right:0;height:50px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 50'%3E%3Cpath fill='%23F5F8FC' d='M0,25L80,28C160,32,320,38,480,36C640,34,800,25,960,22C1120,19,1280,23,1360,26L1440,28L1440,50L0,65Z'/%3E%3C/svg%3E") no-repeat bottom;background-size:cover}
-.hero img{width:130px;margin-bottom:18px;display:block}
 .hero .tag{display:inline-block;background:rgba(244,162,77,.18);border:1px solid rgba(244,162,77,.5);color:var(--accent);font-size:.62rem;text-transform:uppercase;letter-spacing:.18em;padding:4px 12px;border-radius:20px;margin-bottom:10px;font-weight:700}
 .hero h1{font-weight:900;color:white;font-size:clamp(1.6rem,4vw,2.2rem);line-height:1.1;margin-bottom:8px}
 .hero p{color:rgba(255,255,255,.62);font-size:.9rem;max-width:520px;line-height:1.65}
 .page{background:var(--off);padding:20px 20px 40px}
-.card{background:white;border:1px solid var(--border);border-radius:var(--r);margin-bottom:16px;overflow:hidden}
-.card-hdr{padding:11px 18px}
-.card-hdr.blue{background:var(--pale);border-bottom:2px solid var(--blue)}
-.card-hdr.blue p{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.12em;color:var(--blue)}
-.card-hdr.green{background:#EDFBF3;border-bottom:2px solid var(--success)}
-.card-hdr.green p{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.12em;color:#1A7048}
-.card-hdr.amber{background:#FFF5EB;border-bottom:2px solid var(--warn)}
-.card-hdr.amber p{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.12em;color:#A65100}
-.card-hdr.dark{background:var(--blue)}
-.card-hdr.dark p{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.12em;color:white}
-.card-hdr.purple{background:#F3F0FD;border-bottom:2px solid var(--purple)}
-.card-hdr.purple p{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.12em;color:var(--purple)}
-.card-body{padding:14px 18px}
 h3.sub{font-size:13px;font-weight:700;color:var(--blue);margin:16px 0 8px}
 h3.sub:first-child{margin-top:0}
 p.lead{font-size:.88rem;color:var(--muted);line-height:1.7;margin-bottom:12px}
@@ -37,7 +22,6 @@ ul.st{list-style:none;display:flex;flex-direction:column;gap:5px;margin-bottom:1
 ul.st li{font-size:.86rem;color:var(--text);padding-left:14px;position:relative;line-height:1.5}
 ul.st li::before{content:'▸';position:absolute;left:0;color:var(--mid);font-size:.65rem;top:4px}
 .g2{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:12px}
-.g3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;margin-bottom:12px}
 .inner-card{background:var(--off);border-radius:8px;padding:12px 14px}
 .inner-card h4{font-size:.82rem;font-weight:700;color:var(--blue);margin-bottom:6px}
 .inner-card p{font-size:.83rem;color:var(--muted);line-height:1.55}
@@ -46,7 +30,6 @@ ul.st li::before{content:'▸';position:absolute;left:0;color:var(--mid);font-si
 .al-s{background:#EDFBF3;border-left:3px solid var(--success)}
 .al-w{background:#FFF5EB;border-left:3px solid var(--warn)}
 .al-d{background:#FEF2F2;border-left:3px solid var(--danger)}
-.al-p{background:#F3F0FD;border-left:3px solid var(--purple)}
 .ai{font-size:1rem;flex-shrink:0;margin-top:1px}
 .at{font-size:.83rem;line-height:1.6;color:var(--text)}
 .at strong{font-weight:700}
@@ -68,7 +51,20 @@ tr:hover td{background:var(--off)}
 .phase-badge.active{background:#EDFBF3;color:#1A7048}
 .phase-badge.debrief{background:var(--pale);color:var(--blue)}
 .phase-badge.admin{background:#F3F0FD;color:var(--purple)}
-.goal-card{border-radius:8px;padding:12px 14px;margin-bottom:8px;border-left:4px solid;display:flex;gap:12px;align-items:flex-start}
+.pathway-btn{display:inline-block;background:var(--blue);color:white;padding:10px 20px;border-radius:7px;font-size:.86rem;font-weight:700;text-decoration:none;margin-top:8px}
+.pathway-btn:hover{background:var(--dark)}
+
+.acc-item{background:white;border:1px solid var(--border);border-radius:var(--r);margin-bottom:10px;overflow:hidden}
+.acc-hdr{padding:14px 18px;cursor:pointer;display:flex;align-items:center;justify-content:space-between;transition:background .15s;user-select:none}
+.acc-hdr:hover{background:var(--off)}
+.acc-hdr.open{background:var(--pale)}
+.acc-hdr.open .acc-title{color:var(--blue)}
+.acc-hdr.open .acc-chevron{transform:rotate(180deg)}
+.acc-title{font-size:13px;font-weight:700;color:var(--text);display:flex;align-items:center;gap:10px}
+.acc-chevron{color:var(--muted);font-size:.75rem;transition:transform .25s;flex-shrink:0}
+.acc-body{display:none;padding:14px 18px;border-top:1px solid var(--border)}
+.acc-body.open{display:block}
+.goal-card{border-radius:8px;padding:14px 16px;margin-bottom:10px;border-left:4px solid;display:flex;gap:12px;align-items:flex-start}
 .goal-card.cs{background:#EDFBF3;border-color:var(--success)}
 .goal-card.conf{background:#FFF5EB;border-color:var(--warn)}
 .goal-card.race{background:var(--pale);border-color:var(--blue)}
@@ -84,35 +80,8 @@ tr:hover td{background:var(--off)}
 .goal-card.first .goal-info h4{color:var(--purple)}
 .goal-card.skill .goal-info h4{color:var(--danger)}
 .goal-card.rental .goal-info h4{color:#A65100}
-.pathway-btn{display:inline-block;background:var(--blue);color:white;padding:10px 20px;border-radius:7px;font-size:.86rem;font-weight:700;text-decoration:none;margin-top:8px}
-.pathway-btn:hover{background:var(--dark)}
-@media(max-width:600px){.g2,.g3{grid-template-columns:1fr}}
 
-
-/* ACCORDION */
-.acc-item{background:white;border:1px solid var(--border);border-radius:var(--r);margin-bottom:10px;overflow:hidden}
-.acc-hdr{padding:14px 18px;cursor:pointer;display:flex;align-items:center;justify-content:space-between;transition:background .15s;user-select:none}
-.acc-hdr:hover{background:var(--off)}
-.acc-hdr.open{background:var(--pale)}
-.acc-hdr.open .acc-title{color:var(--blue)}
-.acc-hdr.open .acc-chevron{transform:rotate(180deg)}
-.acc-title{font-size:13px;font-weight:700;color:var(--text);display:flex;align-items:center;gap:10px}
-.acc-title .acc-icon{font-size:1rem}
-.acc-chevron{color:var(--muted);font-size:.75rem;transition:transform .25s;flex-shrink:0}
-.acc-body{display:none;padding:14px 18px;border-top:1px solid var(--border)}
-.acc-body.open{display:block}
-.acc-hdr.blue-hdr{background:var(--pale);border-bottom:2px solid var(--blue)}
-.acc-hdr.blue-hdr .acc-title{color:var(--blue)}
-.acc-hdr.green-hdr{background:#EDFBF3;border-bottom:2px solid var(--success)}
-.acc-hdr.green-hdr .acc-title{color:#1A7048}
-.acc-hdr.amber-hdr{background:#FFF5EB;border-bottom:2px solid var(--warn)}
-.acc-hdr.amber-hdr .acc-title{color:#A65100}
-.acc-hdr.red-hdr{background:#FEF2F2;border-bottom:2px solid var(--danger)}
-.acc-hdr.red-hdr .acc-title{color:var(--danger)}
-.acc-hdr.dark-hdr{background:var(--blue)}
-.acc-hdr.dark-hdr .acc-title{color:white}
-.acc-hdr.dark-hdr .acc-chevron{color:rgba(255,255,255,.7)}
-
+@media(max-width:600px){.g2{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -123,18 +92,238 @@ tr:hover td{background:var(--off)}
   <p>Plan it. Deliver it. Log it. Leave them with a next step.</p>
 </div>
 
-
 <div class="page">
 <div style="display:flex;justify-content:flex-end;gap:8px;padding:0 0 12px">
   <button onclick="openAll()" style="background:none;border:1px solid var(--border);border-radius:6px;padding:5px 12px;font-size:.78rem;color:var(--muted);cursor:pointer;font-family:Lato,sans-serif">Expand all</button>
   <button onclick="closeAll()" style="background:none;border:1px solid var(--border);border-radius:6px;padding:5px 12px;font-size:.78rem;color:var(--muted);cursor:pointer;font-family:Lato,sans-serif">Collapse all</button>
 </div>
 
+<!-- OVERVIEW -->
+<div class="acc-item">
+  <div class="acc-hdr open" onclick="toggleAcc(this)">
+    <span class="acc-title">📋 Overview</span>
+    <span class="acc-chevron">▼</span>
+  </div>
+  <div class="acc-body open">
+    <p class="lead">Private lessons are the most personalized experience MacSailing offers. Every student arrives with a specific goal — your job is to find it, build a plan around it, and leave them with a clear next step.</p>
+    <div class="g2">
+      <div class="inner-card"><h4>⏱️ Duration</h4><p>2–4 hours total including prep, delivery, debrief, and logging.</p></div>
+      <div class="inner-card"><h4>👥 Group size</h4><p>1-on-1 up to 5 students. Adjust approach based on how many you have.</p></div>
+      <div class="inner-card"><h4>⛵ Boats</h4><p>Depends on student level and goal. Confirm with admin before the session.</p></div>
+      <div class="inner-card"><h4>📅 TBC lessons</h4><p>No name on calendar + no text by 48hrs before = do not come in. We'll contact you if a booking comes in within 48hrs.</p></div>
+    </div>
+  </div>
+</div>
+
+<!-- COMMON GOALS -->
+<div class="acc-item">
+  <div class="acc-hdr open" onclick="toggleAcc(this)">
+    <span class="acc-title">🎯 Common Lesson Goals</span>
+    <span class="acc-chevron">▼</span>
+  </div>
+  <div class="acc-body open">
+    <p class="lead">Know these cold. Students often can't articulate exactly what they want — ask the right questions and match them to a clear goal.</p>
+    <div class="goal-card cs"><div class="goal-icon">🎓</div><div class="goal-info"><h4>Completing a CANSail objective</h4><p>Check Checklick for what's incomplete. Build the session entirely around those specific skills. Confirm with admin whether Checklick should be updated after.</p></div></div>
+    <div class="goal-card conf"><div class="goal-icon">💪</div><div class="goal-info"><h4>Confidence after a difficult experience</h4><p>Start slow — easy conditions, familiar skills, quick wins early. Never push. Leave them feeling capable, not tested.</p></div></div>
+    <div class="goal-card race"><div class="goal-icon">🏆</div><div class="goal-info"><h4>Racing prep</h4><p>Starts, mark roundings, upwind speed, tactical awareness. Use specific drills. Debrief is critical — be honest and specific.</p></div></div>
+    <div class="goal-card first"><div class="goal-icon">🌊</div><div class="goal-info"><h4>First time on the water</h4><p>Safety, boat parts, propulsion, steering, balance. Gentle conditions. Leave excited not overwhelmed. Recommend CANSail 1 as next step.</p></div></div>
+    <div class="goal-card skill"><div class="goal-icon">🎯</div><div class="goal-info"><h4>Improving a specific skill</h4><p>Ask what's going wrong, when it happens. Build drills around the exact problem — not a generic session.</p></div></div>
+    <div class="goal-card rental"><div class="goal-icon">🔑</div><div class="goal-info"><h4>Working toward a rental qualification</h4><p>Zest = CANSail 1. 420 = CANSail 2. Identify outstanding objectives and focus entirely on those.<br><a href="https://www.macsailing.com/uploads/b/d03c9df0-2263-11ee-a003-f3126df1ef6d/MacSailing%20Program%20Pathway.pdf" target="_blank" class="pathway-btn" style="font-size:.78rem;padding:6px 12px;margin-top:6px">View Program Pathway →</a></p></div></div>
+  </div>
+</div>
+
+<!-- SESSION STRUCTURE -->
+<div class="acc-item">
+  <div class="acc-hdr open" onclick="toggleAcc(this)">
+    <span class="acc-title">⛵ Session Structure</span>
+    <span class="acc-chevron">▼</span>
+  </div>
+  <div class="acc-body open">
+    <div class="timeline">
+      <div class="tblock">
+        <div class="ttime">30 min before</div>
+        <div class="tcontent">
+          <span class="phase-badge prep">Prep</span>
+          <h4>Arrive Early — Plan Before They Do</h4>
+          <ul class="st">
+            <li>Check in with admin — confirm student name, level, any prior notes</li>
+            <li>Pull prior lesson log if student has been before</li>
+            <li>Check <a href="https://app.checklick.com" target="_blank" style="color:var(--blue);font-weight:700;">Checklick</a> for outstanding CANSail objectives</li>
+            <li>Confirm which boat is booked — appropriate for their level?</li>
+            <li>Check conditions — wind, weather, contingency ready</li>
+            <li>Rig the boat and prep gear before student arrives</li>
+          </ul>
+          <div class="al al-i"><div class="ai">💡</div><div class="at"><strong>Handoffs:</strong> If taking over from another instructor, read their log notes before the student arrives. Never let a student feel like they're starting from scratch.</div></div>
+        </div>
+      </div>
+      <div class="tblock">
+        <div class="ttime">Start</div>
+        <div class="tcontent">
+          <span class="phase-badge prep">Introduction</span>
+          <h4>Goal-Setting Conversation — 5–10 min</h4>
+          <ul class="st">
+            <li>"What would make today a success for you?"</li>
+            <li>"Is there anything specific you've been struggling with?"</li>
+            <li>"Have you had lessons before? What did you work on?"</li>
+            <li>"Are you working toward anything — a course, a rental, racing?"</li>
+          </ul>
+          <div class="al al-w"><div class="ai">⚠️</div><div class="at"><strong>For groups of 2–5:</strong> Do this together. If goals conflict, find the common thread. Split focus only if there's a big gap in ability.</div></div>
+        </div>
+      </div>
+      <div class="tblock">
+        <div class="ttime">Main session</div>
+        <div class="tcontent">
+          <span class="phase-badge active">On the Water</span>
+          <h4>Delivery — 1.5 to 3 hrs</h4>
+          <ul class="st">
+            <li>Start with something they can do well — build confidence before pushing</li>
+            <li>One skill focus at a time — don't try to fix everything at once</li>
+            <li>Specific feedback constantly — silence reads as disengagement</li>
+            <li>Adapt if conditions change — have a land alternative ready</li>
+            <li>Check in verbally mid-session — "How are you feeling?"</li>
+          </ul>
+          <div class="g2">
+            <div class="inner-card"><h4>1-on-1</h4><p>Very specific and responsive. Read their energy — push when ready, back off when tired.</p></div>
+            <div class="inner-card"><h4>2–5 students</h4><p>Rotate attention. Assign paired drills so students practice while you coach others. No one waiting around.</p></div>
+          </div>
+        </div>
+      </div>
+      <div class="tblock">
+        <div class="ttime">End</div>
+        <div class="tcontent">
+          <span class="phase-badge debrief">Debrief</span>
+          <h4>Student Debrief — 5–10 min</h4>
+          <ul class="st">
+            <li>Highlight what they improved — be specific, not generic</li>
+            <li>Name one thing to keep practising</li>
+            <li>Tell them their clear next step — course, Mac Crew, another private, rental</li>
+            <li>If CANSail objective — tell them clearly whether they achieved it</li>
+          </ul>
+          <div class="al al-s"><div class="ai">🌟</div><div class="at"><strong>Always end with a next step.</strong> Every student should leave knowing exactly what to do next.</div></div>
+        </div>
+      </div>
+      <div class="tblock">
+        <div class="ttime">After</div>
+        <div class="tcontent">
+          <span class="phase-badge admin">Admin</span>
+          <h4>Log &amp; Wrap-Up</h4>
+          <ul class="st">
+            <li><a href="https://sites.google.com/macsailing.com/staff-hub/logs?authuser=0" target="_blank" style="color:var(--blue);font-weight:700;">Complete the Private Lesson Log</a> in the Staff Hub — same session, not later</li>
+            <li>Log: what was covered, what improved, what still needs work, recommended next step</li>
+            <li>If CANSail objective completed — check with admin whether to update <a href="https://app.checklick.com" target="_blank" style="color:var(--blue);font-weight:700;">Checklick</a></li>
+            <li>Flag equipment issues in the <a href="https://sites.google.com/macsailing.com/staff-hub/logs?authuser=0" target="_blank" style="color:var(--blue);font-weight:700;">Repairs Log</a></li>
+            <li>Return and rinse gear</li>
+          </ul>
+          <div class="al al-i"><div class="ai">📋</div><div class="at"><strong>Why the log matters:</strong> If the student books again with a different instructor, the log is the only connection. Write it for the next person.</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- BOATS -->
+<div class="acc-item">
+  <div class="acc-hdr" onclick="toggleAcc(this)">
+    <span class="acc-title">⚓ Boats &amp; Student Levels</span>
+    <span class="acc-chevron">▼</span>
+  </div>
+  <div class="acc-body">
+    <p class="lead">Confirm the boat with admin before the session.</p>
+    <div class="tw"><table>
+      <tr><th>Boat</th><th>Appropriate for</th><th>Notes</th></tr>
+      <tr><td><strong>RS Zest</strong></td><td>Beginners, CANSail 1, confidence</td><td>Most forgiving. Good for first-timers and rebuilding confidence.</td></tr>
+      <tr><td><strong>420</strong></td><td>CANSail 2, racing prep</td><td>Two-person boat. Skipper/crew dynamic adds complexity.</td></tr>
+      <tr><td><strong>Laser</strong></td><td>CANSail 3, advanced</td><td>Physically demanding. Confirm student is ready.</td></tr>
+      <tr><td><strong>Hobie Getaway</strong></td><td>Groups, experience-focused</td><td>Can take multiple students. Slower response — prepare them.</td></tr>
+    </table></div>
+  </div>
+</div>
+
+<!-- 2-5 STUDENTS -->
+<div class="acc-item">
+  <div class="acc-hdr" onclick="toggleAcc(this)">
+    <span class="acc-title">👥 Managing 2–5 Students</span>
+    <span class="acc-chevron">▼</span>
+  </div>
+  <div class="acc-body">
+    <div class="g2">
+      <div>
+        <h3 class="sub">Before launching</h3>
+        <ul class="st">
+          <li>Understand each student's goal — even if they're a group</li>
+          <li>Assign boats based on level — don't assume everyone is the same</li>
+          <li>Set expectations: "I'll be moving between boats giving everyone feedback"</li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="sub">On the water</h3>
+        <ul class="st">
+          <li>Assign paired drills so students practice while you coach others</li>
+          <li>Rotate attention — no student waits more than 10 minutes</li>
+          <li>Use group check-ins — pull everyone together if needed</li>
+        </ul>
+      </div>
+    </div>
+    <div class="al al-i"><div class="ai">💡</div><div class="at"><strong>Mixed ability:</strong> Teach to the lower level while giving the more advanced student additional challenges. Same approach as an adult course.</div></div>
+  </div>
+</div>
+
+<!-- PATHWAY -->
+<div class="acc-item">
+  <div class="acc-hdr" onclick="toggleAcc(this)">
+    <span class="acc-title">🗺️ Program Pathway — Know Your Recommendations</span>
+    <span class="acc-chevron">▼</span>
+  </div>
+  <div class="acc-body">
+    <div class="tw"><table>
+      <tr><th>Student situation</th><th>Recommend</th></tr>
+      <tr><td>First time, loved it</td><td>CANSail 1</td></tr>
+      <tr><td>CANSail 1 complete</td><td>Mac Crew: Learn + CANSail 2</td></tr>
+      <tr><td>CANSail 2 complete, wants to race</td><td>Mac Crew: Race</td></tr>
+      <tr><td>CANSail 2 complete, wants to cruise</td><td>Basic Cruising → Mac Crew: Cruise</td></tr>
+      <tr><td>Almost finished CANSail level</td><td>Another private or Mac Crew event</td></tr>
+      <tr><td>Wants to rent a Zest</td><td>Complete CANSail 1 first</td></tr>
+      <tr><td>Wants to rent a 420</td><td>Complete CANSail 2 first</td></tr>
+      <tr><td>Wants premium experience</td><td>Vancouver by Sea</td></tr>
+    </table></div>
+    <a href="https://www.macsailing.com/uploads/b/d03c9df0-2263-11ee-a003-f3126df1ef6d/MacSailing%20Program%20Pathway.pdf" target="_blank" class="pathway-btn">View Full Program Pathway →</a>
+  </div>
+</div>
+
+<!-- CONTINGENCIES -->
+<div class="acc-item">
+  <div class="acc-hdr" onclick="toggleAcc(this)">
+    <span class="acc-title">🚨 Contingencies</span>
+    <span class="acc-chevron">▼</span>
+  </div>
+  <div class="acc-body">
+    <div class="g2">
+      <div>
+        <h3 class="sub">🌬️ Conditions change mid-session</h3>
+        <ul class="st">
+          <li>Have a land-based backup plan before launching</li>
+          <li>Head in if wind exceeds the student's ability — don't push through</li>
+          <li>Use shore time for theory, tacking practice, boat parts</li>
+          <li>Frame it positively — "Let's lock in the fundamentals"</li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="sub">😟 Student struggling or wants to stop</h3>
+        <ul class="st">
+          <li>Slow down — never push someone frustrated or scared</li>
+          <li>Break the skill into smaller steps</li>
+          <li>Find something they can do well and end on that</li>
+          <li>If they want to stop — respect it. Log it and flag to admin.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="al al-d"><div class="ai">⚠️</div><div class="at"><strong>Student wants to stop early:</strong> Don't argue. Wrap up professionally, debrief what they achieved, log it. Let admin know so they can follow up with the student.</div></div>
+  </div>
+</div>
+
 </div>
 
 <script>
-
-
 function toggleAcc(el) {
   const hdr = el;
   const body = hdr.nextElementSibling;
@@ -154,7 +343,6 @@ function closeAll() {
     h.nextElementSibling.classList.remove('open');
   });
 }
-
 </script>
 </body>
 </html>
